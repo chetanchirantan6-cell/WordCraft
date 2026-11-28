@@ -1,0 +1,12 @@
+remember count as five
+
+repeat five times
+    say the count
+    set count to the count minus one
+end
+
+if the count is zero then
+    say words Lift off
+otherwise
+    say words Still counting
+end

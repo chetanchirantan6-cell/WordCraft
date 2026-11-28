@@ -1,0 +1,14 @@
+define total with price also quantity
+    return the price times the quantity
+end
+
+remember bill as call total with seven also four
+say the bill
+
+if the bill is greater than twenty then
+    say call uppercase with words order ready
+otherwise
+    say words Keep shopping
+end
+
+say call absolute with negative three
