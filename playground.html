@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Write and run English-word programs with Wordcraft.">
+<title>Wordcraft Playground</title>
+<link rel="stylesheet" href="playground.css">
+<script defer src="vendor/acorn.js"></script>
+<script defer src="import-javascript.js"></script>
+<script defer src="interpreter.js"></script>
+<script defer src="playground.js"></script>
+</head>
+<body>
+<main>
+  <header><span>Wordcraft</span><a href="#guide">Language guide</a></header>
+  <h1>Wordcraft Playground</h1>
+  <p>Write and run programs using English words.</p>
+  <div class="toolbar">
+    <label>Examples <select id="examples"><option value="countdown">Countdown</option><option value="functions">Functions</option><option value="greeting">Greeting</option></select></label>
+    <button id="run">Run program <kbd>Ctrl or ⌘ ↵</kbd></button>
+  </div>
+  <div class="workspace">
+    <section><h2><label for="source">Program</label></h2><textarea id="source" spellcheck="false" autocapitalize="off"></textarea></section>
+    <section><h2>Output</h2><pre id="output" tabindex="0" aria-live="polite">Run the program to see its output here.</pre></section>
+  </div>
+  <details class="importer">
+    <summary>Import JavaScript</summary>
+    <label for="javascript">JavaScript source</label>
+    <textarea id="javascript" spellcheck="false" autocapitalize="off">let count = 3;
+while (count > 0) {
+  console.log(count);
+  count = count - 1;
+}
+console.log("Lift off");</textarea>
+    <button id="convert">Convert to Wordcraft</button>
+    <p id="import-status" role="status"></p>
+  </details>
+  <section id="guide">
+    <h2>Language guide</h2>
+    <dl>
+      <div><dt>Print and remember</dt><dd><code>say words Hello world</code><code>remember score as ten</code><code>set score to the score plus one</code></dd></div>
+      <div><dt>Repeat and decide</dt><dd><code>repeat three times</code><code>if the score is greater than ten then</code>Close each block with <code class="inline">end</code>.</dd></div>
+      <div><dt>Define and call</dt><dd><code>define double with amount</code><code>    return the amount times two</code><code>end</code><code>say call double with five</code></dd></div>
+    </dl>
+  </section>
+</main>
+</body>
+</html>

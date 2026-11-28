@@ -1,0 +1,7 @@
+{
+  "wordPattern": "[A-Za-z]+",
+  "indentationRules": {
+    "increaseIndentPattern": "^\\s*(?:(?:[Ii][Ff]|[Ww][Hh][Ii][Ll][Ee])\\b.*\\b[Tt][Hh][Ee][Nn]|[Rr][Ee][Pp][Ee][Aa][Tt]\\b.*\\b[Tt][Ii][Mm][Ee][Ss]|[Dd][Ee][Ff][Ii][Nn][Ee]\\b.*|[Oo][Tt][Hh][Ee][Rr][Ww][Ii][Ss][Ee])\\s*$",
+    "decreaseIndentPattern": "^\\s*(?:[Ee][Nn][Dd]|[Oo][Tt][Hh][Ee][Rr][Ww][Ii][Ss][Ee])\\s*$"
+  }
+}

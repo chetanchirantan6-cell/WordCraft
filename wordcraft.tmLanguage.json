@@ -1,0 +1,19 @@
+{
+  "name": "Wordcraft",
+  "scopeName": "source.wordcraft",
+  "patterns": [
+    { "name": "comment.line.wordcraft", "match": "(?i)^\\s*note\\b.*$" },
+    { "match": "(?i)\\b(words)(\\s+.*)$", "captures": {
+      "1": { "name": "keyword.other.wordcraft" },
+      "2": { "name": "string.unquoted.wordcraft" }
+    }},
+    { "name": "keyword.control.wordcraft", "match": "(?i)^\\s*(?:say|remember|set|if|while|otherwise|repeat|define|return|end)\\b" },
+    { "match": "(?i)\\b(the)\\s+([a-z]+)\\b", "captures": {
+      "1": { "name": "keyword.other.wordcraft" },
+      "2": { "name": "variable.other.wordcraft" }
+    }},
+    { "name": "keyword.operator.wordcraft", "match": "(?i)\\b(?:as|to|then|is|at least|at most|not|less than|greater than|plus|minus|times|with|also|call|divided by|remainder after|negative)\\b" },
+    { "name": "constant.language.wordcraft", "match": "(?i)\\b(?:true|false)\\b" },
+    { "name": "constant.numeric.wordcraft", "match": "(?i)\\b(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|million|billion)\\b" }
+  ]
+}

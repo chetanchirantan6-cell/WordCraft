@@ -1,0 +1,37 @@
+:root { color-scheme: dark; font-family: system-ui, sans-serif; background:#111419; color:#f3efe6; }
+* { box-sizing:border-box; }
+body { margin:0; }
+main { margin:auto; padding:0 32px 64px; max-width:1200px; }
+header { display:flex; align-items:center; justify-content:space-between; padding:24px 0; border-bottom:1px solid #333945; }
+header span { font-weight:750; }
+a { color:#f6cc90; }
+h1 { font-size:clamp(2.1rem,6vw,4.1rem); margin:36px 0 0; line-height:1.05; letter-spacing:-.055em; }
+p { color:#bbbfca; margin:12px 0 30px; }
+.toolbar { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:12px; }
+label { font-weight:600; }
+select,button { padding:10px 12px; font:inherit; border-radius:7px; }
+select { margin-left:5px; color:inherit; background:#222733; border:1px solid #495364; }
+button { background:#f6cc90; border:1px solid #f6cc90; color:#20170d; font-weight:750; cursor:pointer; }
+kbd { font-size:.75em; margin-left:6px; }
+.workspace { display:grid; grid-template-columns:minmax(0,1.4fr) minmax(0,1fr); gap:12px; }
+.workspace section { border:1px solid #3b4452; border-radius:10px; overflow:hidden; background:#191e27; }
+.workspace h2 { font-size:.95rem; margin:0; padding:12px 16px; background:#242a36; border-bottom:1px solid #3b4452; }
+textarea,pre { display:block; margin:0; padding:16px; background:none; color:#f2eee6; font: .95rem/1.65 ui-monospace,monospace; width:100%; }
+textarea { border:0; min-height:340px; resize:vertical; }
+pre { white-space:pre-wrap; overflow-wrap:anywhere; min-height:100px; max-height:65vh; overflow:auto; }
+pre[data-error="true"] { color:#ffb5a7; }
+:focus-visible { outline:2px solid #f6cc90; outline-offset:-3px; }
+#guide { margin-top:40px; }
+dl { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+dl>div { background:#191e27; border:1px solid #3b4452; border-radius:10px; padding:16px; }
+dt { font-weight:700; margin-bottom:8px; }
+dd { margin:0; color:#bbbfca; }
+code { display:block; color:#f6cc90; overflow-wrap:anywhere; }
+code.inline { display:inline; }
+@media(max-width:700px) { main { padding:0 16px 40px; } .workspace,dl { grid-template-columns:1fr; } textarea { min-height:290px; } }
+.importer { margin-top:18px; border:1px solid #3b4452; border-radius:10px; padding:12px 16px; background:#191e27; }
+.importer summary { cursor:pointer; font-weight:700; }
+.importer label { display:block; margin-top:14px; }
+.importer textarea { min-height:160px; margin:8px 0; padding:10px; border:1px solid #495364; border-radius:7px; }
+.importer p { margin:8px 0 0; }
+.importer p[data-error="true"] { color:#ffb5a7; }

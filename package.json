@@ -1,0 +1,62 @@
+{
+  "name": "wordcraft",
+  "displayName": "Wordcraft",
+  "description": "Write and run programs using English words.",
+  "version": "1.2.0",
+  "publisher": "wordcraft-language",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "wordcraft",
+        "aliases": [
+          "Wordcraft"
+        ],
+        "extensions": [
+          ".wordcraft"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "wordcraft",
+        "scopeName": "source.wordcraft",
+        "path": "./wordcraft.tmLanguage.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "wordcraft.run",
+        "title": "Wordcraft: Run Program",
+        "icon": "$(play)"
+      },
+      {
+        "command": "wordcraft.importJavaScript",
+        "title": "Wordcraft: Import JavaScript"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "wordcraft.run",
+          "when": "editorLangId == wordcraft",
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node --test interpreter.test.js import-javascript.test.js"
+  },
+  "bin": {
+    "wordcraft": "./cli.js"
+  }
+}
